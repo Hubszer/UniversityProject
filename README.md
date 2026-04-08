@@ -1,0 +1,2 @@
+The project is a simple Lecture Management System that allows managing lecturers, lectures, and students. It stores information about lecturers and the courses they teach, as well as students enrolled in those lectures. 
+The system also enables assigning students to specific lectures and viewing enrollment lists. It demonstrates basic relationships between entities, including a many-to-many relationship between students and lectures.
